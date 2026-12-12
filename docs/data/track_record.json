@@ -69,15 +69,31 @@
    "lessons": [
     "L6"
    ]
+  },
+  {
+   "pick_as_of": "2026-12-04",
+   "result_as_of": "2026-12-11",
+   "status": "확정",
+   "publish_mode": "ranks_only",
+   "n_picks": 5,
+   "beat_universe": true,
+   "beat_bench": true,
+   "net_beat_universe": true,
+   "net_beat_bench": true,
+   "pct_rank_among_singles": 56.7,
+   "changed_count": 0,
+   "lessons": [
+    "L4"
+   ]
   }
  ],
  "summary": {
-  "rows": 4,
-  "n": 4,
-  "weeks_beat_universe": 2,
-  "weeks_beat_bench": 1,
-  "weeks_net_beat_universe": 2,
-  "weeks_net_beat_bench": 1,
+  "rows": 5,
+  "n": 5,
+  "weeks_beat_universe": 3,
+  "weeks_beat_bench": 2,
+  "weeks_net_beat_universe": 3,
+  "weeks_net_beat_bench": 2,
   "weeks_no_picks": 0,
   "weeks_pending": 0,
   "weeks_gap": 0,
