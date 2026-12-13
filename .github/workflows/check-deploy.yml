@@ -34,6 +34,9 @@ defaults:
 
 jobs:
   check:
+    # fetch-prices 가 자료를 main 에 올린 뒤의 단계에서 실패한 실행이 불러도 건너뛰지 않게, 상태 함수를 직접 적습니다.
+    # if 가 없으면 success() 가 기본으로 붙는데, 불려 온 job 이 호출한 쪽의 실패한 job 까지 따지는지는 문서에 없습니다. 취소한 실행에서는 돌지 않습니다.
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -84,7 +87,8 @@ jobs:
 
   deploy:
     needs: check
-    if: github.event_name != 'pull_request'
+    # 검사(check)가 성공했을 때만 배포하고, PR 에서는 배포하지 않습니다 — 위와 같은 이유로 success() 에 기대지 않고 검사 결과를 직접 봅니다.
+    if: ${{ !cancelled() && needs.check.result == 'success' && github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
