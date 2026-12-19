@@ -1,0 +1,606 @@
+{
+ "schema": "picks/1",
+ "as_of": {
+  "date": "2026-12-18",
+  "et": "2026-12-18 16:00",
+  "kst": "2026-12-19 06:00",
+  "half_day": false
+ },
+ "week": {
+  "start": "2026-12-14",
+  "end": "2026-12-18",
+  "prev_end": "2026-12-11",
+  "trading_days": 5,
+  "half_day": false,
+  "short": false
+ },
+ "generated_at_utc": "2026-12-19 09:17",
+ "run": {
+  "id": "50469642829",
+  "url": "https://github.com/dongkyuchoikr-hue/fde-lab/actions/runs/50469642829",
+  "sha": "79f99af246be9d476c60fd70af35c9c9b093a365"
+ },
+ "rules_version": "v1",
+ "rules_frozen_on": "2026-11-09",
+ "universe_version": "2026-11-09",
+ "publish_mode": "ranks_only",
+ "provider": "eodhd",
+ "status": "확정",
+ "status_message_ko": "조건 4개를 통과한 19개 중 점수 순으로 5개(같은 업종 최대 2개).",
+ "late": false,
+ "gate_summary": {
+  "M": 30,
+  "fresh_count": 30,
+  "universe_count": 30,
+  "above_ma200": 20,
+  "surge_excluded": 2,
+  "crash_excluded": 2,
+  "data_excluded": 0,
+  "passed": 19
+ },
+ "market": {
+  "ticker": "SPY",
+  "above_ma200": false,
+  "dir_1w": "상승"
+ },
+ "previous": {
+  "as_of": "2026-12-11",
+  "status": "확정",
+  "tickers": [
+   "AAPL",
+   "TRV",
+   "KO",
+   "V",
+   "PG"
+  ],
+  "picks": [
+   {
+    "rank": 1,
+    "ticker": "AAPL",
+    "name_ko": "애플",
+    "sector_ko": "정보기술",
+    "score": 86.9
+   },
+   {
+    "rank": 2,
+    "ticker": "TRV",
+    "name_ko": "트래블러스",
+    "sector_ko": "금융",
+    "score": 86.9
+   },
+   {
+    "rank": 3,
+    "ticker": "KO",
+    "name_ko": "코카콜라",
+    "sector_ko": "필수소비재",
+    "score": 86.2
+   },
+   {
+    "rank": 4,
+    "ticker": "V",
+    "name_ko": "비자",
+    "sector_ko": "금융",
+    "score": 84.5
+   },
+   {
+    "rank": 5,
+    "ticker": "PG",
+    "name_ko": "P&G",
+    "sector_ko": "필수소비재",
+    "score": 82.1
+   }
+  ]
+ },
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "KO",
+   "name_ko": "코카콜라",
+   "sector_ko": "필수소비재",
+   "score": 91.1,
+   "rank_all": 1,
+   "pct": {
+    "trend": 82.8,
+    "calm": 100.0,
+    "dd": 89.7
+   },
+   "ranks": {
+    "trend": 6,
+    "calm": 1,
+    "dd": 4,
+    "week": 21
+   },
+   "state": "유지",
+   "reasons_ko": [
+    "추세 — 한 달 전 가격이 반년 전보다 얼마나 올랐나: 30개 중 6위. 최근 한 달은 되돌림이 잦았던 구간이라 계산에서 뺐습니다.",
+    "잔잔함 — 평소 하루 움직임이 작은 순서로 30개 중 1번째.",
+    "낙폭 — 최근 3개월 고점에서 바닥까지 내려간 폭이 작은 순서로 30개 중 4번째. 작은 낙폭이 안전을 뜻하지는 않습니다."
+   ],
+   "reference_ko": "이번 주 하락 · 시장(SPY)보다 못함 · 거래량 평소 수준 · 200일 추세선 위",
+   "flags": [],
+   "closing_ko": "이 종목이 뽑힌 이유는 과거 가격 숫자가 위 조건에 맞아서이지, 오를 것이라는 예측이 아닙니다. 이번 주 선정 ≠ 매수 권유. 비중·금액은 이 도구가 정하지 않습니다."
+  },
+  {
+   "rank": 2,
+   "ticker": "V",
+   "name_ko": "비자",
+   "sector_ko": "금융",
+   "score": 86.2,
+   "rank_all": 2,
+   "pct": {
+    "trend": 93.1,
+    "calm": 79.3,
+    "dd": 86.2
+   },
+   "ranks": {
+    "trend": 3,
+    "calm": 7,
+    "dd": 5,
+    "week": 18
+   },
+   "state": "유지",
+   "reasons_ko": [
+    "추세 — 한 달 전 가격이 반년 전보다 얼마나 올랐나: 30개 중 3위. 최근 한 달은 되돌림이 잦았던 구간이라 계산에서 뺐습니다.",
+    "잔잔함 — 평소 하루 움직임이 작은 순서로 30개 중 7번째.",
+    "낙폭 — 최근 3개월 고점에서 바닥까지 내려간 폭이 작은 순서로 30개 중 5번째. 작은 낙폭이 안전을 뜻하지는 않습니다."
+   ],
+   "reference_ko": "이번 주 보합 · 시장(SPY)보다 못함 · 거래량 평소 수준 · 200일 추세선 위",
+   "flags": [],
+   "closing_ko": "이 종목이 뽑힌 이유는 과거 가격 숫자가 위 조건에 맞아서이지, 오를 것이라는 예측이 아닙니다. 이번 주 선정 ≠ 매수 권유. 비중·금액은 이 도구가 정하지 않습니다."
+  },
+  {
+   "rank": 3,
+   "ticker": "TRV",
+   "name_ko": "트래블러스",
+   "sector_ko": "금융",
+   "score": 85.5,
+   "rank_all": 3,
+   "pct": {
+    "trend": 86.2,
+    "calm": 93.1,
+    "dd": 69.0
+   },
+   "ranks": {
+    "trend": 5,
+    "calm": 3,
+    "dd": 10,
+    "week": 15
+   },
+   "state": "유지",
+   "reasons_ko": [
+    "추세 — 한 달 전 가격이 반년 전보다 얼마나 올랐나: 30개 중 5위. 최근 한 달은 되돌림이 잦았던 구간이라 계산에서 뺐습니다.",
+    "잔잔함 — 평소 하루 움직임이 작은 순서로 30개 중 3번째.",
+    "낙폭 — 최근 3개월 고점에서 바닥까지 내려간 폭이 작은 순서로 30개 중 10번째. 작은 낙폭이 안전을 뜻하지는 않습니다."
+   ],
+   "reference_ko": "이번 주 보합 · 시장(SPY)보다 못함 · 거래량 평소 수준 · 200일 추세선 위",
+   "flags": [],
+   "closing_ko": "이 종목이 뽑힌 이유는 과거 가격 숫자가 위 조건에 맞아서이지, 오를 것이라는 예측이 아닙니다. 이번 주 선정 ≠ 매수 권유. 비중·금액은 이 도구가 정하지 않습니다."
+  },
+  {
+   "rank": 4,
+   "ticker": "PG",
+   "name_ko": "P&G",
+   "sector_ko": "필수소비재",
+   "score": 82.8,
+   "rank_all": 4,
+   "pct": {
+    "trend": 62.1,
+    "calm": 96.6,
+    "dd": 96.6
+   },
+   "ranks": {
+    "trend": 12,
+    "calm": 2,
+    "dd": 2,
+    "week": 10
+   },
+   "state": "유지",
+   "reasons_ko": [
+    "추세 — 한 달 전 가격이 반년 전보다 얼마나 올랐나: 30개 중 12위. 최근 한 달은 되돌림이 잦았던 구간이라 계산에서 뺐습니다.",
+    "잔잔함 — 평소 하루 움직임이 작은 순서로 30개 중 2번째.",
+    "낙폭 — 최근 3개월 고점에서 바닥까지 내려간 폭이 작은 순서로 30개 중 2번째. 작은 낙폭이 안전을 뜻하지는 않습니다."
+   ],
+   "reference_ko": "이번 주 상승 · 시장(SPY)보다 못함 · 거래량 평소 수준 · 200일 추세선 위",
+   "flags": [],
+   "closing_ko": "이 종목이 뽑힌 이유는 과거 가격 숫자가 위 조건에 맞아서이지, 오를 것이라는 예측이 아닙니다. 이번 주 선정 ≠ 매수 권유. 비중·금액은 이 도구가 정하지 않습니다."
+  },
+  {
+   "rank": 5,
+   "ticker": "DIS",
+   "name_ko": "디즈니",
+   "sector_ko": "커뮤니케이션",
+   "score": 79.3,
+   "rank_all": 5,
+   "pct": {
+    "trend": 79.3,
+    "calm": 72.4,
+    "dd": 93.1
+   },
+   "ranks": {
+    "trend": 7,
+    "calm": 9,
+    "dd": 3,
+    "week": 22
+   },
+   "state": "신규",
+   "reasons_ko": [
+    "추세 — 한 달 전 가격이 반년 전보다 얼마나 올랐나: 30개 중 7위. 최근 한 달은 되돌림이 잦았던 구간이라 계산에서 뺐습니다.",
+    "잔잔함 — 평소 하루 움직임이 작은 순서로 30개 중 9번째.",
+    "낙폭 — 최근 3개월 고점에서 바닥까지 내려간 폭이 작은 순서로 30개 중 3번째. 작은 낙폭이 안전을 뜻하지는 않습니다."
+   ],
+   "reference_ko": "이번 주 하락 · 시장(SPY)보다 못함 · 거래량 평소 수준 · 200일 추세선 위",
+   "flags": [],
+   "closing_ko": "이 종목이 뽑힌 이유는 과거 가격 숫자가 위 조건에 맞아서이지, 오를 것이라는 예측이 아닙니다. 이번 주 선정 ≠ 매수 권유. 비중·금액은 이 도구가 정하지 않습니다."
+  }
+ ],
+ "not_selected": [
+  {
+   "ticker": "AAPL",
+   "name_ko": "애플",
+   "sector_ko": "정보기술",
+   "score": 76.6,
+   "rank_all": 6,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [],
+   "dir_1w": "보합"
+  },
+  {
+   "ticker": "AMGN",
+   "name_ko": "암젠",
+   "sector_ko": "헬스케어",
+   "score": 76.6,
+   "rank_all": 7,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [],
+   "dir_1w": "상승"
+  },
+  {
+   "ticker": "MCD",
+   "name_ko": "맥도날드",
+   "sector_ko": "경기소비재",
+   "score": 70.4,
+   "rank_all": 8,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [],
+   "dir_1w": "보합"
+  },
+  {
+   "ticker": "WMT",
+   "name_ko": "월마트",
+   "sector_ko": "필수소비재",
+   "score": 64.2,
+   "rank_all": 9,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [],
+   "dir_1w": "하락"
+  },
+  {
+   "ticker": "CVX",
+   "name_ko": "셰브런",
+   "sector_ko": "에너지",
+   "score": 61.4,
+   "rank_all": 10,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [
+    "BIG_DD"
+   ],
+   "dir_1w": "상승"
+  },
+  {
+   "ticker": "JNJ",
+   "name_ko": "존슨앤드존슨",
+   "sector_ko": "헬스케어",
+   "score": 61.4,
+   "rank_all": 11,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [],
+   "dir_1w": "하락"
+  },
+  {
+   "ticker": "MRK",
+   "name_ko": "머크",
+   "sector_ko": "헬스케어",
+   "score": 59.3,
+   "rank_all": 12,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [],
+   "dir_1w": "하락"
+  },
+  {
+   "ticker": "MSFT",
+   "name_ko": "마이크로소프트",
+   "sector_ko": "정보기술",
+   "score": 58.6,
+   "rank_all": 13,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [
+    "BIG_DD"
+   ],
+   "dir_1w": "상승"
+  },
+  {
+   "ticker": "MMM",
+   "name_ko": "3M",
+   "sector_ko": "산업재",
+   "score": 55.9,
+   "rank_all": 14,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [],
+   "dir_1w": "하락"
+  },
+  {
+   "ticker": "SHW",
+   "name_ko": "셔윈윌리엄스",
+   "sector_ko": "소재",
+   "score": 53.8,
+   "rank_all": 15,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [],
+   "dir_1w": "하락"
+  },
+  {
+   "ticker": "HD",
+   "name_ko": "홈디포",
+   "sector_ko": "경기소비재",
+   "score": 53.1,
+   "rank_all": 16,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [],
+   "dir_1w": "하락"
+  },
+  {
+   "ticker": "AXP",
+   "name_ko": "아메리칸 익스프레스",
+   "sector_ko": "금융",
+   "score": 52.4,
+   "rank_all": 17,
+   "why_code": "BELOW_MA200",
+   "why_ko": "C2 미충족 — 200일 추세선 아래",
+   "flags": [
+    "BELOW_MA200",
+    "FAR_FROM_HIGH"
+   ],
+   "dir_1w": "상승"
+  },
+  {
+   "ticker": "JPM",
+   "name_ko": "JP모건",
+   "sector_ko": "금융",
+   "score": 49.7,
+   "rank_all": 18,
+   "why_code": "BELOW_MA200",
+   "why_ko": "C2 미충족 — 200일 추세선 아래",
+   "flags": [
+    "BELOW_MA200",
+    "BIG_DD"
+   ],
+   "dir_1w": "보합"
+  },
+  {
+   "ticker": "HON",
+   "name_ko": "허니웰(테크놀로지스)",
+   "sector_ko": "산업재",
+   "score": 47.6,
+   "rank_all": 19,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [],
+   "dir_1w": "보합"
+  },
+  {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "sector_ko": "경기소비재",
+   "score": 46.2,
+   "rank_all": 20,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [
+    "VOLATILE"
+   ],
+   "dir_1w": "상승"
+  },
+  {
+   "ticker": "CRM",
+   "name_ko": "세일즈포스",
+   "sector_ko": "정보기술",
+   "score": 44.1,
+   "rank_all": 21,
+   "why_code": "BELOW_MA200",
+   "why_ko": "C2 미충족 — 200일 추세선 아래",
+   "flags": [
+    "BELOW_MA200",
+    "VOLATILE",
+    "BIG_DD",
+    "FAR_FROM_HIGH"
+   ],
+   "dir_1w": "하락"
+  },
+  {
+   "ticker": "IBM",
+   "name_ko": "IBM",
+   "sector_ko": "정보기술",
+   "score": 32.4,
+   "rank_all": 22,
+   "why_code": "RANK",
+   "why_ko": "조건은 통과했지만 점수가 5위 밖",
+   "flags": [],
+   "dir_1w": "보합"
+  },
+  {
+   "ticker": "GS",
+   "name_ko": "골드만삭스",
+   "sector_ko": "금융",
+   "score": 25.5,
+   "rank_all": 23,
+   "why_code": "BELOW_MA200",
+   "why_ko": "C2 미충족 — 200일 추세선 아래",
+   "flags": [
+    "BELOW_MA200",
+    "BIG_DD",
+    "FAR_FROM_HIGH"
+   ],
+   "dir_1w": "상승"
+  },
+  {
+   "ticker": "UNH",
+   "name_ko": "유나이티드헬스",
+   "sector_ko": "헬스케어",
+   "score": 24.1,
+   "rank_all": 24,
+   "why_code": "BELOW_MA200",
+   "why_ko": "C2 미충족 — 200일 추세선 아래",
+   "flags": [
+    "BELOW_MA200",
+    "VOLATILE",
+    "BIG_DD"
+   ],
+   "dir_1w": "상승"
+  },
+  {
+   "ticker": "NKE",
+   "name_ko": "나이키",
+   "sector_ko": "경기소비재",
+   "score": 19.3,
+   "rank_all": 25,
+   "why_code": "BELOW_MA200",
+   "why_ko": "C2 미충족 — 200일 추세선 아래",
+   "flags": [
+    "BELOW_MA200",
+    "VOLATILE",
+    "BIG_DD",
+    "FAR_FROM_HIGH"
+   ],
+   "dir_1w": "하락"
+  },
+  {
+   "ticker": "BA",
+   "name_ko": "보잉",
+   "sector_ko": "산업재",
+   "score": 13.8,
+   "rank_all": 26,
+   "why_code": "BELOW_MA200",
+   "why_ko": "C2 미충족 — 200일 추세선 아래",
+   "flags": [
+    "BELOW_MA200",
+    "VOLATILE",
+    "BIG_DD",
+    "FAR_FROM_HIGH"
+   ],
+   "dir_1w": "하락"
+  },
+  {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "sector_ko": "커뮤니케이션",
+   "score": 13.1,
+   "rank_all": 27,
+   "why_code": "BELOW_MA200",
+   "why_ko": "C2 미충족 — 200일 추세선 아래",
+   "flags": [
+    "BELOW_MA200",
+    "VOLATILE",
+    "BIG_DD",
+    "FAR_FROM_HIGH"
+   ],
+   "dir_1w": "상승"
+  },
+  {
+   "ticker": "CSCO",
+   "name_ko": "시스코",
+   "sector_ko": "정보기술",
+   "score": 12.4,
+   "rank_all": 28,
+   "why_code": "SURGE",
+   "why_ko": "C3 — 이번 주 10% 넘게 올라 이번 주는 제외",
+   "flags": [
+    "SURGE",
+    "VOLATILE",
+    "BIG_DD"
+   ],
+   "dir_1w": "상승"
+  },
+  {
+   "ticker": "CAT",
+   "name_ko": "캐터필러",
+   "sector_ko": "산업재",
+   "score": 2.0,
+   "rank_all": 29,
+   "why_code": "BELOW_MA200",
+   "why_ko": "C2 미충족 — 200일 추세선 아래",
+   "flags": [
+    "BELOW_MA200",
+    "CRASH_DAY",
+    "VOLATILE",
+    "BIG_DD",
+    "FAR_FROM_HIGH"
+   ],
+   "dir_1w": "상승"
+  },
+  {
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "sector_ko": "정보기술",
+   "score": 1.4,
+   "rank_all": 30,
+   "why_code": "BELOW_MA200",
+   "why_ko": "C2 미충족 — 200일 추세선 아래",
+   "flags": [
+    "BELOW_MA200",
+    "SURGE",
+    "CRASH_DAY",
+    "VOLATILE",
+    "VOL_UP",
+    "BIG_DD",
+    "FAR_FROM_HIGH"
+   ],
+   "dir_1w": "상승"
+  }
+ ],
+ "changes": {
+  "added": [
+   "DIS"
+  ],
+  "dropped": [
+   {
+    "ticker": "AAPL",
+    "now_code": "RANK",
+    "now_ko": "조건은 통과했지만 점수가 5위 밖"
+   }
+  ],
+  "kept": [
+   "KO",
+   "PG",
+   "TRV",
+   "V"
+  ],
+  "buys": 1,
+  "sells": 1,
+  "changed_count": 1,
+  "prev_as_of": "2026-12-11"
+ },
+ "sector_mix": {
+  "필수소비재": 2,
+  "금융": 2,
+  "커뮤니케이션": 1
+ },
+ "basket_flags": [
+  {
+   "code": "MARKET_BELOW_MA200",
+   "message_ko": "시장 전체(SPY)가 200일 추세선 아래입니다. 이런 때는 조건을 통과하는 종목이 줄거나 0개가 됩니다 — 쉬어 가는 것도 선택입니다."
+  }
+ ],
+ "rule_line_ko": "조건: 데이터 충분 · 200일 추세선 위 · 이번 주 +10% 급등 아님 · 최근 4주 −7% 급락 없음 → 점수: 추세 40 · 잔잔함 40 · 낙폭 20 → 상위 5 · 같은 업종 최대 2개",
+ "disclaimer_ko": "투자 조언이 아닙니다. 이 목록은 과거 가격 숫자가 미리 정한 규칙에 맞았다는 뜻이지 앞으로 오를 종목이라는 뜻이 아니며, 수익을 예측하지 않습니다."
+}
