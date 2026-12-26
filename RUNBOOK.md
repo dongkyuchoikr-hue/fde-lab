@@ -76,7 +76,7 @@
 
 ## 3. 이전 판으로 돌아가기
 
-**main 을 이전 판으로 되돌려 본 적은 아직 없습니다.** 되돌리기는 병합하지 않고 닫은 연습 PR #8 안에서만 해 봤습니다. 아래에서 「계획」이라고 적은 것은 아무도 돌려 보지 않은 순서입니다.
+**main 되돌리기는 2026-12-26 에 한 번 해 봤습니다**(아래 기록). PR 화면의 **Revert** 버튼은 아직 눌러 보지 않았습니다. 아래에서 「계획」이라고 적은 것은 아무도 돌려 보지 않은 순서입니다.
 
 **증상**
 - 병합한 변경 때문에 화면이나 자료가 틀려졌고, 고치는 것보다 그 변경을 빼는 편이 빠릅니다.
@@ -87,7 +87,7 @@
 - 그 변경이 `docs/data/picks/` · `docs/data/results/` · `docs/data/track_record.json` 을 건드리는지 봅니다. 이 셋은 추가만 하는 기록입니다.
 
 **조치**
-- 병합된 PR (계획): GitHub 문서의 방법대로 Pull requests 목록에서 그 PR 을 열고 아래쪽의 **Revert** 를 누릅니다. 원래 병합을 되돌리는 새 PR 이 만들어지고, 그 PR 을 병합합니다. 되돌리는 PR 도 `docs/` · `scripts/` · `README.md` 를 바꾸면 다른 PR 과 같은 길(검사 → 병합 → 배포)을 탑니다. 충돌이 나거나 GitHub 에서 병합한 PR 이 아니면 커밋을 하나씩 되돌려야 할 수 있습니다(GitHub 문서의 주의).
+- 병합된 PR (버튼은 계획 · 같은 일을 `git revert -m 1` 로 해 봄): GitHub 문서의 방법대로 Pull requests 목록에서 그 PR 을 열고 아래쪽의 **Revert** 를 누릅니다. 원래 병합을 되돌리는 새 PR 이 만들어지고, 그 PR 을 병합합니다. 되돌리는 PR 도 `docs/` · `scripts/` · `README.md` 를 바꾸면 다른 PR 과 같은 길(검사 → 병합 → 배포)을 탑니다. 충돌이 나거나 GitHub 에서 병합한 PR 이 아니면 커밋을 하나씩 되돌려야 할 수 있습니다(GitHub 문서의 주의).
 - PR 없이 main 에 올라간 커밋: Revert 를 누를 PR 이 없습니다. 2026-11-29 에는 되돌리지 않고 고치는 PR 을 새로 올렸습니다(1번 기록).
 - 주간 봇 커밋: PR 이 아니어서 Revert 버튼이 없고, 되돌리지 않습니다. [scripts/check_frozen.py](scripts/check_frozen.py) 는 기준 커밋에 있던 `picks/` 파일이 바뀌거나 지워지면, `results/` 파일이 바뀌거나 지워지면(상태가 `보류` 인 파일만 다시 계산돼 바뀔 수 있음), `track_record.json` 의 행이 지워지거나 바뀌면(상태가 `보류` 인 행만 바뀔 수 있음) 실패합니다. 새 파일과 새 행을 더하는 것은 통과합니다. 봇 커밋은 그 주의 동결 사본·지난주 결과·기록 행을 더하는 커밋이라, 통째로 되돌리면 이 검사가 실패합니다. 그 주 자료가 틀렸을 때의 순서는 아직 정하지 않았습니다.
 - 그 주 자료가 틀려 보이는데 물어볼 사람이 없을 때 (계획): 주간 봇 커밋은 건드리지 않습니다. 본 것(실행 링크 · job · 단계 이름 · 화면 문구)을 먼저 적어 둡니다(원본 저장소에서는 Issues 의 「고칠 것 (Bug)」 양식에 적습니다).
@@ -97,4 +97,5 @@
 
 **기록**
 - 해 봄 (2026-11-22 · [PR #8](https://github.com/dongkyuchoikr-hue/fde-lab/pull/8) · [실행 44972783089](https://github.com/dongkyuchoikr-hue/fde-lab/actions/runs/44972783089)): 깨뜨린 커밋 17def20 다음에 되돌리는 커밋 a3f8f14 를 같은 PR 에 올렸습니다. 되돌린 뒤 PR 의 바뀐 파일이 0개가 되어 check-deploy 가 다시 돌지 않았고, PR 은 병합하지 않고 닫았습니다. main 과 사이트는 바뀌지 않았습니다.
-- 아직 안 해 봄: 병합된 PR 을 **Revert** 로 되돌리기 · main 을 이전 판으로 되돌린 뒤 사이트가 따라 바뀌는지 확인하기 · 봇 커밋을 되돌리기(로컬 사본에서만 확인 — 2026-12-09, 봇 커밋 b262454 를 되돌린 상태에서 `check_frozen.py` 가 「삭제됨 — 기록은 추가만 합니다」 세 건으로 실패) · 사이트 내리기(Unpublish site) · 워크플로 끄기(Disable workflow).
+- 해 봄 (2026-12-26 · AI 가 함 · [PR #17](https://github.com/dongkyuchoikr-hue/fde-lab/pull/17) → [PR #18](https://github.com/dongkyuchoikr-hue/fde-lab/pull/18)): main 에서 깨뜨리고 되살렸습니다. `weekly.json` 의 `as_of` 를 지운 PR 을 빨간불인 채로 병합하자 「데이터 파일 검사」가 실패하고 배포가 건너뛰어졌습니다([실행 51933031773](https://github.com/dongkyuchoikr-hue/fde-lab/actions/runs/51933031773)). 사이트는 기준일 2026-12-24 그대로였습니다. `git revert -m 1` 로 만든 되돌리는 PR 을 병합하자 검사 · 배포 · 배포 확인이 통과했습니다([실행 51933124645](https://github.com/dongkyuchoikr-hue/fde-lab/actions/runs/51933124645)). main 이 깨져 있던 시간은 53초(19:12:44~19:13:37 KST), 초록불까지는 1분 49초입니다.
+- 아직 안 해 봄: PR 화면의 **Revert** 버튼으로 되돌리기 · 이미 배포된 변경을 되돌려 사이트가 따라 바뀌는지 확인하기 · 봇 커밋을 되돌리기(로컬 사본에서만 확인 — 2026-12-09, 봇 커밋 b262454 를 되돌린 상태에서 `check_frozen.py` 가 「삭제됨 — 기록은 추가만 합니다」 세 건으로 실패) · 사이트 내리기(Unpublish site) · 워크플로 끄기(Disable workflow).
