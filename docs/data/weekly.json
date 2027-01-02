@@ -1,24 +1,24 @@
 {
  "schema": "weekly/2",
  "as_of": {
-  "date": "2026-12-24",
-  "et": "2026-12-24 13:00",
-  "kst": "2026-12-25 03:00",
-  "half_day": true
+  "date": "2026-12-31",
+  "et": "2026-12-31 16:00",
+  "kst": "2027-01-01 06:00",
+  "half_day": false
  },
  "week": {
-  "start": "2026-12-21",
-  "end": "2026-12-24",
-  "prev_end": "2026-12-18",
+  "start": "2026-12-28",
+  "end": "2026-12-31",
+  "prev_end": "2026-12-24",
   "trading_days": 4,
-  "half_day": true,
+  "half_day": false,
   "short": true
  },
- "generated_at_utc": "2026-12-26 10:04",
+ "generated_at_utc": "2027-01-02 10:27",
  "run": {
-  "id": "51931919878",
-  "url": "https://github.com/dongkyuchoikr-hue/fde-lab/actions/runs/51931919878",
-  "sha": "b6d11992d269dfe707f80d63b1520b93e7070e8e"
+  "id": "53284449286",
+  "url": "https://github.com/dongkyuchoikr-hue/fde-lab/actions/runs/53284449286",
+  "sha": "8e9bbd8de57b30676e8d422c4c61bd47179417a2"
  },
  "provider": "eodhd",
  "provider_name_ko": "EODHD (eodhd.com) 일별 시세 API",
@@ -26,7 +26,7 @@
  "adjusted": true,
  "terms_url": "https://eodhd.com/financial-apis/terms-conditions",
  "attribution_ko": "데이터 출처: EODHD (eodhd.com) · 수정 종가 기준 · 개인 학습용 분석 결과만 게시",
- "fetched_at_utc": "2026-12-26 10:02",
+ "fetched_at_utc": "2027-01-02 10:26",
  "universe": {
   "name": "다우존스 산업평균(DJIA) 30종목",
   "name_short_ko": "다우 30",
@@ -38,18 +38,20 @@
   "ticker": "SPY",
   "name_ko": "S&P 500 ETF (SPY)",
   "fresh": true,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-31",
   "days_of_data": 251,
   "high_window_days": 250,
-  "above_ma200": true,
+  "above_ma200": false,
   "worst_day_4w": {
    "date": "2026-12-10",
    "market_down_too": null,
    "volume_spike": false
   },
   "suspect": null,
-  "dir_1w": "상승",
-  "flags": []
+  "dir_1w": "하락",
+  "flags": [
+   "MARKET_BELOW_MA200"
+  ]
  },
  "M": 30,
  "fresh_count": 30,
@@ -61,7 +63,7 @@
    "sector_ko": "정보기술",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
@@ -77,18 +79,18 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
-   "beat_bench_1w": true,
-   "beat_universe_1w": true,
+   "dir_1w": "하락",
+   "beat_bench_1w": false,
+   "beat_universe_1w": false,
    "ranks": {
-    "trend": 3,
-    "calm": 4.5,
+    "trend": 11,
+    "calm": 5,
     "dd": 10,
-    "week": 14
+    "week": 19
    },
    "pct": {
-    "trend": 93.1,
-    "calm": 87.9,
+    "trend": 65.5,
+    "calm": 86.2,
     "dd": 69.0
    },
    "flags": []
@@ -99,7 +101,7 @@
    "sector_ko": "헬스케어",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
@@ -115,17 +117,17 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "보합",
-   "beat_bench_1w": false,
-   "beat_universe_1w": false,
+   "dir_1w": "하락",
+   "beat_bench_1w": true,
+   "beat_universe_1w": true,
    "ranks": {
-    "trend": 1,
+    "trend": 3,
     "calm": 13,
     "dd": 8,
-    "week": 27
+    "week": 11
    },
    "pct": {
-    "trend": 100.0,
+    "trend": 93.1,
     "calm": 58.6,
     "dd": 75.9
    },
@@ -137,7 +139,7 @@
    "sector_ko": "경기소비재",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
@@ -153,19 +155,19 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
+   "dir_1w": "하락",
    "beat_bench_1w": true,
    "beat_universe_1w": true,
    "ranks": {
-    "trend": 15,
+    "trend": 14,
     "calm": 23,
-    "dd": 13,
-    "week": 6
+    "dd": 12,
+    "week": 12
    },
    "pct": {
-    "trend": 51.7,
+    "trend": 55.2,
     "calm": 24.1,
-    "dd": 58.6
+    "dd": 62.1
    },
    "flags": [
     "VOLATILE"
@@ -177,7 +179,7 @@
    "sector_ko": "금융",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": false,
@@ -193,22 +195,23 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
+   "dir_1w": "하락",
    "beat_bench_1w": false,
    "beat_universe_1w": false,
    "ranks": {
-    "trend": 21,
-    "calm": 8,
+    "trend": 22,
+    "calm": 9,
     "dd": 18,
-    "week": 20
+    "week": 21
    },
    "pct": {
-    "trend": 31.0,
-    "calm": 75.9,
+    "trend": 27.6,
+    "calm": 72.4,
     "dd": 41.4
    },
    "flags": [
-    "BELOW_MA200"
+    "BELOW_MA200",
+    "FAR_FROM_HIGH"
    ]
   },
   {
@@ -217,7 +220,7 @@
    "sector_ko": "산업재",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": false,
@@ -233,19 +236,19 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
+   "dir_1w": "하락",
    "beat_bench_1w": true,
-   "beat_universe_1w": true,
+   "beat_universe_1w": false,
    "ranks": {
     "trend": 29,
-    "calm": 22,
-    "dd": 24,
-    "week": 5
+    "calm": 21.5,
+    "dd": 23,
+    "week": 15.5
    },
    "pct": {
     "trend": 3.4,
-    "calm": 27.6,
-    "dd": 20.7
+    "calm": 29.3,
+    "dd": 24.1
    },
    "flags": [
     "BELOW_MA200",
@@ -260,7 +263,7 @@
    "sector_ko": "산업재",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": false,
@@ -276,14 +279,14 @@
     "C3": true,
     "C4": false
    },
-   "dir_1w": "상승",
-   "beat_bench_1w": true,
-   "beat_universe_1w": true,
+   "dir_1w": "하락",
+   "beat_bench_1w": false,
+   "beat_universe_1w": false,
    "ranks": {
     "trend": 30,
     "calm": 29,
     "dd": 29,
-    "week": 9
+    "week": 26
    },
    "pct": {
     "trend": 0.0,
@@ -304,7 +307,7 @@
    "sector_ko": "정보기술",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": false,
@@ -324,13 +327,13 @@
    "beat_bench_1w": false,
    "beat_universe_1w": false,
    "ranks": {
-    "trend": 8,
+    "trend": 7,
     "calm": 25,
     "dd": 28,
-    "week": 30
+    "week": 22
    },
    "pct": {
-    "trend": 75.9,
+    "trend": 79.3,
     "calm": 17.2,
     "dd": 6.9
    },
@@ -347,7 +350,7 @@
    "sector_ko": "정보기술",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
@@ -364,16 +367,16 @@
     "C4": true
    },
    "dir_1w": "상승",
-   "beat_bench_1w": false,
-   "beat_universe_1w": false,
+   "beat_bench_1w": true,
+   "beat_universe_1w": true,
    "ranks": {
-    "trend": 24,
+    "trend": 21,
     "calm": 28,
     "dd": 25,
-    "week": 17
+    "week": 2
    },
    "pct": {
-    "trend": 20.7,
+    "trend": 31.0,
     "calm": 6.9,
     "dd": 17.2
    },
@@ -388,7 +391,7 @@
    "sector_ko": "에너지",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
@@ -408,13 +411,13 @@
    "beat_bench_1w": true,
    "beat_universe_1w": true,
    "ranks": {
-    "trend": 6,
+    "trend": 2,
     "calm": 12,
     "dd": 21,
-    "week": 3
+    "week": 1
    },
    "pct": {
-    "trend": 82.8,
+    "trend": 96.6,
     "calm": 62.1,
     "dd": 31.0
    },
@@ -428,7 +431,7 @@
    "sector_ko": "커뮤니케이션",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
@@ -444,18 +447,18 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
-   "beat_bench_1w": true,
-   "beat_universe_1w": true,
+   "dir_1w": "하락",
+   "beat_bench_1w": false,
+   "beat_universe_1w": false,
    "ranks": {
-    "trend": 4,
-    "calm": 10,
+    "trend": 1,
+    "calm": 7,
     "dd": 3,
-    "week": 1
+    "week": 18
    },
    "pct": {
-    "trend": 89.7,
-    "calm": 69.0,
+    "trend": 100.0,
+    "calm": 79.3,
     "dd": 93.1
    },
    "flags": []
@@ -466,7 +469,7 @@
    "sector_ko": "커뮤니케이션",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": false,
@@ -482,14 +485,14 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
-   "beat_bench_1w": true,
-   "beat_universe_1w": true,
+   "dir_1w": "하락",
+   "beat_bench_1w": false,
+   "beat_universe_1w": false,
    "ranks": {
     "trend": 25,
     "calm": 27,
     "dd": 27,
-    "week": 7
+    "week": 28.5
    },
    "pct": {
     "trend": 17.2,
@@ -509,7 +512,7 @@
    "sector_ko": "금융",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": false,
@@ -525,17 +528,17 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "보합",
+   "dir_1w": "하락",
    "beat_bench_1w": false,
    "beat_universe_1w": false,
    "ranks": {
-    "trend": 28,
+    "trend": 24,
     "calm": 20,
     "dd": 19,
-    "week": 29
+    "week": 23
    },
    "pct": {
-    "trend": 6.9,
+    "trend": 20.7,
     "calm": 34.5,
     "dd": 37.9
    },
@@ -551,12 +554,130 @@
    "sector_ko": "경기소비재",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
+   "days_of_data": 251,
+   "high_window_days": 250,
+   "above_ma200": false,
+   "worst_day_4w": {
+    "date": "2026-12-15",
+    "market_down_too": true,
+    "volume_spike": false
+   },
+   "suspect": null,
+   "gates": {
+    "C1": true,
+    "C2": false,
+    "C3": true,
+    "C4": true
+   },
+   "dir_1w": "하락",
+   "beat_bench_1w": false,
+   "beat_universe_1w": false,
+   "ranks": {
+    "trend": 18,
+    "calm": 16,
+    "dd": 15,
+    "week": 27
+   },
+   "pct": {
+    "trend": 41.4,
+    "calm": 48.3,
+    "dd": 51.7
+   },
+   "flags": [
+    "BELOW_MA200"
+   ]
+  },
+  {
+   "ticker": "HON",
+   "name_ko": "허니웰(테크놀로지스)",
+   "sector_ko": "산업재",
+   "in_universe": true,
+   "fresh": true,
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
    "worst_day_4w": {
-    "date": "2026-12-15",
+    "date": "2026-12-10",
+    "market_down_too": true,
+    "volume_spike": false
+   },
+   "suspect": null,
+   "gates": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "dir_1w": "하락",
+   "beat_bench_1w": false,
+   "beat_universe_1w": false,
+   "ranks": {
+    "trend": 15,
+    "calm": 15,
+    "dd": 11,
+    "week": 25
+   },
+   "pct": {
+    "trend": 51.7,
+    "calm": 51.7,
+    "dd": 65.5
+   },
+   "flags": []
+  },
+  {
+   "ticker": "IBM",
+   "name_ko": "IBM",
+   "sector_ko": "정보기술",
+   "in_universe": true,
+   "fresh": true,
+   "last_date": "2026-12-31",
+   "days_of_data": 251,
+   "high_window_days": 250,
+   "above_ma200": true,
+   "worst_day_4w": {
+    "date": "2026-12-31",
+    "market_down_too": false,
+    "volume_spike": false
+   },
+   "suspect": null,
+   "gates": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "dir_1w": "하락",
+   "beat_bench_1w": true,
+   "beat_universe_1w": false,
+   "ranks": {
+    "trend": 23,
+    "calm": 21.5,
+    "dd": 17,
+    "week": 13
+   },
+   "pct": {
+    "trend": 24.1,
+    "calm": 29.3,
+    "dd": 44.8
+   },
+   "flags": [
+    "VOLATILE"
+   ]
+  },
+  {
+   "ticker": "JNJ",
+   "name_ko": "존슨앤드존슨",
+   "sector_ko": "헬스케어",
+   "in_universe": true,
+   "fresh": true,
+   "last_date": "2026-12-31",
+   "days_of_data": 251,
+   "high_window_days": 250,
+   "above_ma200": true,
+   "worst_day_4w": {
+    "date": "2026-12-10",
     "market_down_too": true,
     "volume_spike": false
    },
@@ -568,132 +689,18 @@
     "C4": true
    },
    "dir_1w": "보합",
-   "beat_bench_1w": false,
-   "beat_universe_1w": false,
-   "ranks": {
-    "trend": 18,
-    "calm": 15,
-    "dd": 11,
-    "week": 28
-   },
-   "pct": {
-    "trend": 41.4,
-    "calm": 51.7,
-    "dd": 65.5
-   },
-   "flags": []
-  },
-  {
-   "ticker": "HON",
-   "name_ko": "허니웰(테크놀로지스)",
-   "sector_ko": "산업재",
-   "in_universe": true,
-   "fresh": true,
-   "last_date": "2026-12-24",
-   "days_of_data": 251,
-   "high_window_days": 250,
-   "above_ma200": true,
-   "worst_day_4w": {
-    "date": "2026-12-10",
-    "market_down_too": true,
-    "volume_spike": false
-   },
-   "suspect": null,
-   "gates": {
-    "C1": true,
-    "C2": true,
-    "C3": true,
-    "C4": true
-   },
-   "dir_1w": "상승",
    "beat_bench_1w": true,
    "beat_universe_1w": true,
    "ranks": {
-    "trend": 20,
-    "calm": 14,
-    "dd": 12,
-    "week": 10
-   },
-   "pct": {
-    "trend": 34.5,
-    "calm": 55.2,
-    "dd": 62.1
-   },
-   "flags": []
-  },
-  {
-   "ticker": "IBM",
-   "name_ko": "IBM",
-   "sector_ko": "정보기술",
-   "in_universe": true,
-   "fresh": true,
-   "last_date": "2026-12-24",
-   "days_of_data": 251,
-   "high_window_days": 250,
-   "above_ma200": true,
-   "worst_day_4w": {
-    "date": "2026-12-15",
-    "market_down_too": true,
-    "volume_spike": false
-   },
-   "suspect": null,
-   "gates": {
-    "C1": true,
-    "C2": true,
-    "C3": true,
-    "C4": true
-   },
-   "dir_1w": "상승",
-   "beat_bench_1w": true,
-   "beat_universe_1w": true,
-   "ranks": {
-    "trend": 23,
-    "calm": 21,
-    "dd": 17,
-    "week": 11
-   },
-   "pct": {
-    "trend": 24.1,
-    "calm": 31.0,
-    "dd": 44.8
-   },
-   "flags": []
-  },
-  {
-   "ticker": "JNJ",
-   "name_ko": "존슨앤드존슨",
-   "sector_ko": "헬스케어",
-   "in_universe": true,
-   "fresh": true,
-   "last_date": "2026-12-24",
-   "days_of_data": 251,
-   "high_window_days": 250,
-   "above_ma200": true,
-   "worst_day_4w": {
-    "date": "2026-12-10",
-    "market_down_too": true,
-    "volume_spike": false
-   },
-   "suspect": null,
-   "gates": {
-    "C1": true,
-    "C2": true,
-    "C3": true,
-    "C4": true
-   },
-   "dir_1w": "상승",
-   "beat_bench_1w": false,
-   "beat_universe_1w": false,
-   "ranks": {
-    "trend": 14,
+    "trend": 16,
     "calm": 11,
-    "dd": 15,
-    "week": 21
+    "dd": 14,
+    "week": 5
    },
    "pct": {
-    "trend": 55.2,
+    "trend": 48.3,
     "calm": 65.5,
-    "dd": 51.7
+    "dd": 55.2
    },
    "flags": []
   },
@@ -703,7 +710,7 @@
    "sector_ko": "금융",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": false,
@@ -719,18 +726,18 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
+   "dir_1w": "하락",
    "beat_bench_1w": true,
-   "beat_universe_1w": true,
+   "beat_universe_1w": false,
    "ranks": {
-    "trend": 19,
-    "calm": 9,
+    "trend": 20,
+    "calm": 10,
     "dd": 20,
-    "week": 13
+    "week": 14
    },
    "pct": {
-    "trend": 37.9,
-    "calm": 72.4,
+    "trend": 34.5,
+    "calm": 69.0,
     "dd": 34.5
    },
    "flags": [
@@ -744,12 +751,12 @@
    "sector_ko": "필수소비재",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
    "worst_day_4w": {
-    "date": "2026-11-30",
+    "date": "2026-12-11",
     "market_down_too": false,
     "volume_spike": false
    },
@@ -760,17 +767,17 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
-   "beat_bench_1w": false,
-   "beat_universe_1w": false,
+   "dir_1w": "하락",
+   "beat_bench_1w": true,
+   "beat_universe_1w": true,
    "ranks": {
-    "trend": 9,
+    "trend": 12,
     "calm": 1,
     "dd": 4,
-    "week": 25
+    "week": 8
    },
    "pct": {
-    "trend": 72.4,
+    "trend": 62.1,
     "calm": 100.0,
     "dd": 89.7
    },
@@ -782,88 +789,12 @@
    "sector_ko": "경기소비재",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
    "worst_day_4w": {
-    "date": "2026-12-01",
-    "market_down_too": false,
-    "volume_spike": false
-   },
-   "suspect": null,
-   "gates": {
-    "C1": true,
-    "C2": true,
-    "C3": true,
-    "C4": true
-   },
-   "dir_1w": "상승",
-   "beat_bench_1w": false,
-   "beat_universe_1w": false,
-   "ranks": {
-    "trend": 16,
-    "calm": 6,
-    "dd": 1,
-    "week": 18
-   },
-   "pct": {
-    "trend": 48.3,
-    "calm": 82.8,
-    "dd": 100.0
-   },
-   "flags": []
-  },
-  {
-   "ticker": "MMM",
-   "name_ko": "3M",
-   "sector_ko": "산업재",
-   "in_universe": true,
-   "fresh": true,
-   "last_date": "2026-12-24",
-   "days_of_data": 251,
-   "high_window_days": 250,
-   "above_ma200": true,
-   "worst_day_4w": {
-    "date": "2026-12-10",
-    "market_down_too": true,
-    "volume_spike": false
-   },
-   "suspect": null,
-   "gates": {
-    "C1": true,
-    "C2": true,
-    "C3": true,
-    "C4": true
-   },
-   "dir_1w": "상승",
-   "beat_bench_1w": false,
-   "beat_universe_1w": false,
-   "ranks": {
-    "trend": 11,
-    "calm": 17,
-    "dd": 7,
-    "week": 24
-   },
-   "pct": {
-    "trend": 65.5,
-    "calm": 44.8,
-    "dd": 79.3
-   },
-   "flags": []
-  },
-  {
-   "ticker": "MRK",
-   "name_ko": "머크",
-   "sector_ko": "헬스케어",
-   "in_universe": true,
-   "fresh": true,
-   "last_date": "2026-12-24",
-   "days_of_data": 251,
-   "high_window_days": 250,
-   "above_ma200": true,
-   "worst_day_4w": {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "market_down_too": true,
     "volume_spike": false
    },
@@ -876,16 +807,92 @@
    },
    "dir_1w": "상승",
    "beat_bench_1w": true,
-   "beat_universe_1w": false,
+   "beat_universe_1w": true,
+   "ranks": {
+    "trend": 19,
+    "calm": 6,
+    "dd": 1,
+    "week": 3
+   },
+   "pct": {
+    "trend": 37.9,
+    "calm": 82.8,
+    "dd": 100.0
+   },
+   "flags": []
+  },
+  {
+   "ticker": "MMM",
+   "name_ko": "3M",
+   "sector_ko": "산업재",
+   "in_universe": true,
+   "fresh": true,
+   "last_date": "2026-12-31",
+   "days_of_data": 251,
+   "high_window_days": 250,
+   "above_ma200": true,
+   "worst_day_4w": {
+    "date": "2026-12-10",
+    "market_down_too": true,
+    "volume_spike": false
+   },
+   "suspect": null,
+   "gates": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "dir_1w": "하락",
+   "beat_bench_1w": true,
+   "beat_universe_1w": true,
+   "ranks": {
+    "trend": 5,
+    "calm": 17,
+    "dd": 6,
+    "week": 6
+   },
+   "pct": {
+    "trend": 86.2,
+    "calm": 44.8,
+    "dd": 82.8
+   },
+   "flags": []
+  },
+  {
+   "ticker": "MRK",
+   "name_ko": "머크",
+   "sector_ko": "헬스케어",
+   "in_universe": true,
+   "fresh": true,
+   "last_date": "2026-12-31",
+   "days_of_data": 251,
+   "high_window_days": 250,
+   "above_ma200": true,
+   "worst_day_4w": {
+    "date": "2026-12-10",
+    "market_down_too": true,
+    "volume_spike": false
+   },
+   "suspect": null,
+   "gates": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "dir_1w": "하락",
+   "beat_bench_1w": true,
+   "beat_universe_1w": true,
    "ranks": {
     "trend": 13,
-    "calm": 16,
+    "calm": 14,
     "dd": 16,
-    "week": 15
+    "week": 9
    },
    "pct": {
     "trend": 58.6,
-    "calm": 48.3,
+    "calm": 55.2,
     "dd": 48.3
    },
    "flags": []
@@ -896,7 +903,7 @@
    "sector_ko": "정보기술",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
@@ -912,18 +919,18 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
+   "dir_1w": "하락",
    "beat_bench_1w": true,
-   "beat_universe_1w": true,
+   "beat_universe_1w": false,
    "ranks": {
-    "trend": 2,
-    "calm": 19,
+    "trend": 4,
+    "calm": 18,
     "dd": 26,
-    "week": 8
+    "week": 15.5
    },
    "pct": {
-    "trend": 96.6,
-    "calm": 37.9,
+    "trend": 89.7,
+    "calm": 41.4,
     "dd": 13.8
    },
    "flags": [
@@ -936,7 +943,7 @@
    "sector_ko": "경기소비재",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": false,
@@ -952,17 +959,17 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
-   "beat_bench_1w": true,
-   "beat_universe_1w": true,
+   "dir_1w": "하락",
+   "beat_bench_1w": false,
+   "beat_universe_1w": false,
    "ranks": {
-    "trend": 22,
+    "trend": 27,
     "calm": 26,
     "dd": 22,
-    "week": 2
+    "week": 20
    },
    "pct": {
-    "trend": 27.6,
+    "trend": 10.3,
     "calm": 13.8,
     "dd": 27.6
    },
@@ -979,7 +986,7 @@
    "sector_ko": "정보기술",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": false,
@@ -995,17 +1002,17 @@
     "C3": true,
     "C4": false
    },
-   "dir_1w": "보합",
+   "dir_1w": "하락",
    "beat_bench_1w": false,
    "beat_universe_1w": false,
    "ranks": {
-    "trend": 26,
+    "trend": 28,
     "calm": 30,
     "dd": 30,
-    "week": 26
+    "week": 30
    },
    "pct": {
-    "trend": 13.8,
+    "trend": 6.9,
     "calm": 0.0,
     "dd": 0.0
    },
@@ -1023,7 +1030,7 @@
    "sector_ko": "필수소비재",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
@@ -1039,17 +1046,17 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
-   "beat_bench_1w": false,
+   "dir_1w": "하락",
+   "beat_bench_1w": true,
    "beat_universe_1w": false,
    "ranks": {
-    "trend": 10,
+    "trend": 9,
     "calm": 2,
     "dd": 2,
-    "week": 22
+    "week": 17
    },
    "pct": {
-    "trend": 69.0,
+    "trend": 72.4,
     "calm": 96.6,
     "dd": 96.6
    },
@@ -1061,7 +1068,7 @@
    "sector_ko": "소재",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
@@ -1077,19 +1084,19 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
-   "beat_bench_1w": true,
+   "dir_1w": "하락",
+   "beat_bench_1w": false,
    "beat_universe_1w": false,
    "ranks": {
     "trend": 17,
-    "calm": 18,
-    "dd": 6,
-    "week": 16
+    "calm": 19,
+    "dd": 7,
+    "week": 28.5
    },
    "pct": {
     "trend": 44.8,
-    "calm": 41.4,
-    "dd": 82.8
+    "calm": 37.9,
+    "dd": 79.3
    },
    "flags": []
   },
@@ -1099,7 +1106,7 @@
    "sector_ko": "금융",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
@@ -1115,17 +1122,17 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
-   "beat_bench_1w": false,
-   "beat_universe_1w": false,
+   "dir_1w": "하락",
+   "beat_bench_1w": true,
+   "beat_universe_1w": true,
    "ranks": {
-    "trend": 7,
+    "trend": 8,
     "calm": 3,
     "dd": 9,
-    "week": 19
+    "week": 7
    },
    "pct": {
-    "trend": 79.3,
+    "trend": 75.9,
     "calm": 93.1,
     "dd": 72.4
    },
@@ -1137,7 +1144,7 @@
    "sector_ko": "헬스케어",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": false,
@@ -1153,19 +1160,19 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
-   "beat_bench_1w": false,
-   "beat_universe_1w": false,
+   "dir_1w": "보합",
+   "beat_bench_1w": true,
+   "beat_universe_1w": true,
    "ranks": {
-    "trend": 27,
+    "trend": 26,
     "calm": 24,
-    "dd": 23,
-    "week": 23
+    "dd": 24,
+    "week": 4
    },
    "pct": {
-    "trend": 10.3,
+    "trend": 13.8,
     "calm": 20.7,
-    "dd": 24.1
+    "dd": 20.7
    },
    "flags": [
     "BELOW_MA200",
@@ -1179,7 +1186,7 @@
    "sector_ko": "금융",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
@@ -1195,18 +1202,18 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
-   "beat_bench_1w": true,
-   "beat_universe_1w": true,
+   "dir_1w": "하락",
+   "beat_bench_1w": false,
+   "beat_universe_1w": false,
    "ranks": {
-    "trend": 5,
-    "calm": 7,
+    "trend": 6,
+    "calm": 8,
     "dd": 5,
-    "week": 4
+    "week": 24
    },
    "pct": {
-    "trend": 86.2,
-    "calm": 79.3,
+    "trend": 82.8,
+    "calm": 75.9,
     "dd": 86.2
    },
    "flags": []
@@ -1217,13 +1224,13 @@
    "sector_ko": "필수소비재",
    "in_universe": true,
    "fresh": true,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-31",
    "days_of_data": 251,
    "high_window_days": 250,
    "above_ma200": true,
    "worst_day_4w": {
-    "date": "2026-11-30",
-    "market_down_too": false,
+    "date": "2026-12-15",
+    "market_down_too": true,
     "volume_spike": false
    },
    "suspect": null,
@@ -1233,19 +1240,19 @@
     "C3": true,
     "C4": true
    },
-   "dir_1w": "상승",
+   "dir_1w": "하락",
    "beat_bench_1w": true,
    "beat_universe_1w": true,
    "ranks": {
-    "trend": 12,
-    "calm": 4.5,
-    "dd": 14,
-    "week": 12
+    "trend": 10,
+    "calm": 4,
+    "dd": 13,
+    "week": 10
    },
    "pct": {
-    "trend": 62.1,
-    "calm": 87.9,
-    "dd": 55.2
+    "trend": 69.0,
+    "calm": 89.7,
+    "dd": 58.6
    },
    "flags": []
   }
